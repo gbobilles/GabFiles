@@ -1,0 +1,57 @@
+,,,,,,,,,,,,
+,End to End Test Scenarios,,,,,,,,,,,
+,,,,,,,,,,,,
+,Total Tests,Pass Rate,,,,,,,,,,
+,0,0.00%,,,,,,,,,,
+,,,,,,,,,,,,
+,Test Case ID,Workflow ID,Test Case,Pre-conditions,Test Steps,Test Data,Expected Result,Actual Result,Status,Tester,Date Tested,Remarks
+,TC_01,TC_01,Verify 3-Line Layout ,"Create a work order in the web with the following jobs status:
+1. Ready
+2. Inprogress
+3. Submitted
+4. Completed","1. Open the Android app
+2. Navigate to a vessel
+3. Select the Jobs tab",,Each task entry must display three distinct lines: 1. Task Type (Left) / Timestamp (Right) 2. Status (Left) / TWL# (Right-aligned) 3. Issued by [User Name],,Pass,Gabriel,"August 12, 2026",
+,TC_02,TC_02,Verify Status Indicators & Colors ,"Create a work order in the web with the following jobs status:
+1. Ready
+2. Inprogress
+3. Submitted
+4. Completed","1. Open the Android app
+2. Navigate to a vessel
+3. Select the Jobs tab
+4. Observe the status text on the second line for different tasks.",,Status must follow the Web color scheme: • Completed: Blue/Teal • Ready: Green • In Progress: Orange • Submitted: Purple,,Pass,Gabriel,"August 12, 2026",
+,TC_03,TC_03,Verify TWL & Task Number Formatting ,"Create a work order in the web with the following jobs status:
+1. Ready
+2. Inprogress
+3. Submitted
+4. Completed","1. Open the Android app
+2. Navigate to a vessel
+3. Select the Jobs tab
+4.Locate a task with a TWL and Task number (e.g., TWL 25, Task 5).",,• Format: TWL25#5 • TWL25 (prefix and number) must be in Teal. • #5 (hash and number) must be in Grey.,,Pass,Gabriel,"August 12, 2026",
+,TC_04,TC_04,Verify Right-Alignment ,"Create a work order in the web with the following jobs status:
+1. Ready
+2. Inprogress
+3. Submitted
+4. Completed","1. Open the Android app
+2. Navigate to a vessel
+3. Select the Jobs tab
+4. Check the positioning of the TWL string.",,The TWL string must be strictly right-aligned on the same line as the Status indicator.,,Pass,Gabriel,"August 12, 2026",
+,TC_05,TC_05,"Verify ""Assigned To"" Field ","Create a work order rn the web that ""Assigned to"" dropdown is not empty","1. Open the Android app
+2. Navigate to a vessel
+3. Select the Jobs tab
+4. Check the third line of the task entry.",,"Displays the name of the user who assigned the task (e.g., ""System User"").",,Pass,Gabriel,"August 12, 2026",
+,TC_06,TC_06,Verify Missing TWL/Task Data,Create a work order in the web with no jobs,"1. Open the Android app
+2. Navigate to a vessel
+3. Select the Jobs tab
+",,It should not displayed on the job list in vessel jobs page,,Pass,Gabriel,"August 12, 2026",
+,TC_07,TC_07,Verify Unrecognized Status like Reply and Cancelled,"Create a work order in the web with the following jobs status:
+1. Cancelled
+2.  Reply
+","1. Open the Android app
+2. Navigate to a vessel
+3. Select the Jobs tab
+4. View a WO that has Reply and Cancelled job",,It should not displayed on the job list in vessel jobs page,,Pass,Gabriel,"August 12, 2026",
+,TC_08,TC_08,"Verify ""Assigned to"" Field is empty, its show ""Unassigned"" instead of an empty name.","Create a work orde rin the web that ""Assigned to"" dropdown is empty","1. Open the Android app
+2. Navigate to a vessel
+3. Select the Jobs tab
+4.Check the third line of the task entry.",,"show ""Unassigned"" instead of an empty name.",,Pass,Gabriel,"August 12, 2026",
